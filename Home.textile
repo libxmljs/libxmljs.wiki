@@ -1,3 +1,0 @@
-This is a forked repository. Have a look at
-        "sprsquish's libxmljs wiki":/sprsquish/libxmljs
-        for more information.
