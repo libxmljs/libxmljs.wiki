@@ -1,32 +1,29 @@
-# Basics
+# Libxmljs
 
-* GitHub Repo - http://github.com/polotek/libxmljs
-* Docs - http://github.com/polotek/libxmljs/wiki
+LibXML bindings for Google's v8 javascript engine.
 
-# Requirements
+It also plays nicely with [[node.js|http://nodejs.org/]]
 
-* libxml
-* v8 (for the standalone version)
-* node.js (for the node.js version, v8 comes bundled)
+## Basics
 
-# Building
+* GitHub Repo - [[http://github.com/polotek/libxmljs]]
+* Docs - [[http://github.com/polotek/libxmljs/wiki]]
+* Mailing list - [[http://groups.google.com/group/libxmljs]]
+* [[#Requirements]]
+* [[Installation/Building|#Building]]
 
-To build the node.js plugin use:
-
-    make libxmljs.node
-
-Standalone version is coming soon
-
-# Using
+## Using
 
 *node.js*
 Move libxmljs.node to your project's directory and throw this into your script:
 
     var libxml = require('libxmljs');
 
-# API
+## API
 
-## Builder
+Some examples below or check out the full [[Documentation]]
+
+### Builder
 
 There are two main ways to use the builder. The first:
 
@@ -42,7 +39,12 @@ There are two main ways to use the builder. The first:
 Calling doc.toString() will yield the following XML:
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <root><child foo="bar"><grandchild baz="fizbuzz">grandchild content</grandchild></child><sibling>with content!</sibling></root>
+    <root>
+        <child foo="bar">
+            <grandchild baz="fizbuzz">grandchild content</grandchild>
+        </child>
+        <sibling>with content!</sibling>
+    </root>
 
 The other way is through chaining (indentation is meant to represent location in the tree):
 
@@ -56,7 +58,7 @@ The other way is through chaining (indentation is meant to represent location in
 
 This will yield the same results.
 
-## Parsing
+### Parsing
 
 By file:
 
@@ -66,7 +68,7 @@ By String:
 
     var doc = libxml.parseXmlString([xmlString]);
 
-### SAX Parsing
+#### SAX Parsing
 
 Callbacks for SAX are created during the instantiation of the parser object. You can omit any callback you're not interested in. Below is just a list of callbacks currently supported with the arguments they'll be sent.
 
@@ -88,7 +90,7 @@ Callbacks for SAX are created during the instantiation of the parser object. You
     // Parse a file:
     parser.parseFile([filename]);
 
-### SAX Push Parsing
+#### SAX Push Parsing
 
 Push parsers are created the same way DOM parsers are, but take input a chunk at a time:
 
@@ -106,3 +108,17 @@ Push parsers are created the same way DOM parsers are, but take input a chunk at
 
     while(xmlChunk)
       parser.push(xmlChunk);
+
+## Requirements
+
+* libxml
+* v8 (for the standalone version)
+* node.js (for the node.js version, v8 comes bundled)
+
+## Building
+
+To build the node.js plugin use:
+
+    make libxmljs.node
+
+Standalone version is coming soon
