@@ -2,7 +2,7 @@
 
 The Element class represents an element node in the XML tree.
 
-### Constructor
+### Constructor<br/>
 
 
 #### new libxmljs.Element(doc, name)
@@ -93,7 +93,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-### Methods
+### Methods<br/>
 
 
 #### element.addChild(child)

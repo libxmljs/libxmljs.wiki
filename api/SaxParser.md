@@ -2,7 +2,7 @@
 
 libxmljs provides a SAX2 parser interface that can take a string, file.
 
-### Constructor
+### Constructor<br/>
 
 
 #### new libxml.SaxParser()
@@ -17,7 +17,7 @@ libxmljs provides a SAX2 parser interface that can take a string, file.
 *callback* - a function that accepts the new sax parser as an argument  
 
 
-### Methods
+### Methods<br/>
 
 
 #### parser.parseString(string)

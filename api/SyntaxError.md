@@ -4,7 +4,7 @@ Syntax Errors are generated during document parsing. Recoverable errors will be
 pushed to an array on the document (Document#errors). Fatal errors will be
 thrown and will need to be caught.
 
-### Properties
+### Properties<br/>
 
 
 #### error.domain

@@ -3,7 +3,7 @@
 The Document class represents an XML document. It can be created by
 instantiating an object using the "new" keyword or by parsing a document.
 
-### Constructor
+### Constructor<br/>
 
 
 #### new libxmljs.Document();
@@ -72,7 +72,7 @@ to encoding.
 
 >**returns**  a new document object
 
-### Methods
+### Methods<br/>
 
 
 #### doc.child(idx)
