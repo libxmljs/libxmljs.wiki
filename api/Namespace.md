@@ -2,7 +2,7 @@
 
 Namespace is a an object representing the namespace of a specific node.
 
-### Constructor<br/>
+### Constructor
 
 #### new libxmljs.Namespace(node, prefix, href)
 
@@ -16,7 +16,7 @@ Namespace is a an object representing the namespace of a specific node.
 
 >**returns**  a new namespace object
 
-### Methods<br/>
+### Methods
 
 #### namespace.href()
 

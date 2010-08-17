@@ -2,7 +2,7 @@
 
 libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 
-### Constructor<br/>
+### Constructor
 
 
 #### new libxmljs.SaxPushParser()
@@ -17,7 +17,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *callback* - a function that accepts the new sax parser as an argument  
 
 
-### Methods<br/>
+### Methods
 
 
 #### parser.push(string)

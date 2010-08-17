@@ -2,7 +2,7 @@
 
 The module export object that comes from `require('libxmljs')`
 
-### **Properties<br/>**
+### **Properties**
 
 **version**  
 

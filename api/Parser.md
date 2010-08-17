@@ -3,7 +3,7 @@
 A document can be parsed as a string or a file. Once parsed an object holding
 the document as a set of javascript objects is returned
 
-### Methods<br/>
+### Methods
 
 
 #### libxmljs.parseXmlString(string)
