@@ -42,10 +42,10 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 
 >**args**  
 *elem* - a string representing the element name  
-*attrs* - an array of arrays: [[key, prefix, uri, value]]  
+*attrs* - an array of arrays: `[[key, prefix, uri, value]]`  
 *prefix* - a string representing the namespace prefix of the element  
 *uri* - the namespace URI of the element  
-*namespaces* - an array of arrays: [[prefix, uri]]  
+*namespaces* - an array of arrays: `[[prefix, uri]]`  
 
 
 #### parser.onEndElementNS(function(elem, prefix, uri) {})
