@@ -7,4 +7,4 @@
 * [[Parser]]
 * [[SaxParser]]
 * [[SaxPushParser]]
-* [[SyntaxErrorXmlDocument]]
+* [[SyntaxError]]
