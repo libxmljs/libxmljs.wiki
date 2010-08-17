@@ -4,67 +4,70 @@ Syntax Errors are generated during document parsing. Recoverable errors will be
 pushed to an array on the document (Document#errors). Fatal errors will be
 thrown and will need to be caught.
 
-#### syntaxerror.domain
+### Properties
+
+
+#### error.domain
 
 >What part of the library raised this error
 
 >**returns**  a Number or null
 
-#### syntaxerror.code
+#### error.code
 
 >The error code
 
 >**returns**  a Number or null
 
-#### syntaxerror.message
+#### error.message
 
 >human-readable informative error message
 
 >**returns**  a String or null
 
-#### syntaxerror.level
+#### error.level
 
 >how consequent is the error
 
 >**returns**  a Number or null
 
-#### syntaxerror.file
+#### error.file
 
 >the filename
 
 >**returns**  a String or null
 
-#### syntaxerror.line
+#### error.line
 
 >the line number if available
 
 >**returns**  a Number or null
 
-#### syntaxerror.str1
+#### error.str1
 
 >extra string information
 
 >**returns**  a String or null
 
-#### syntaxerror.str2
+#### error.str2
 
 >extra string information
 
 >**returns**  a String or null
 
-#### syntaxerror.str3
+#### error.str3
 
 >extra string information
 
 >**returns**  a String or null
 
-#### syntaxerror.int1
+#### error.int1
 
 >extra number information
 
 >**returns**  a Number or null
 
-#### syntaxerror.column
+#### error.column
 
 >column number of the error or 0 if N/A
 

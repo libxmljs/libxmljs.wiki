@@ -5,7 +5,8 @@ the document as a set of javascript objects is returned
 
 ### Methods
 
-#### parser.libxml.parseXmlString(string)
+
+#### libxmljs.parseXmlString(string)
 
 >Parse an in-memory XML string
 
@@ -15,7 +16,7 @@ the document as a set of javascript objects is returned
 
 >**returns**  an XmlDocument object
 
-#### parser.libxml.parseXmlFile(filename)
+#### libxmljs.parseXmlFile(filename)
 
 >Parse an XML file
 
@@ -25,7 +26,7 @@ the document as a set of javascript objects is returned
 
 >**returns**  an XmlDocument object
 
-#### parser.libxml.parseHtmlString(string)
+#### libxmljs.parseHtmlString(string)
 
 >Parse an in-memory HTML string
 
@@ -35,7 +36,7 @@ the document as a set of javascript objects is returned
 
 >**returns**  an HtmlDocument object
 
-#### parser.libxml.parseHtmlFile(filename)
+#### libxmljs.parseHtmlFile(filename)
 
 >Parse an HTML file
 

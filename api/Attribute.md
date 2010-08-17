@@ -4,6 +4,7 @@ The Attribute object represents an element attribute.
 
 ### Constructor
 
+
 #### new libxml.Attribute(node, name, value)
 
 >Creates a new attribute on node with name and value
@@ -31,6 +32,7 @@ The Attribute object represents an element attribute.
 >**returns**  a new attribute object
 
 ### Methods
+
 
 #### attribute.name()
 

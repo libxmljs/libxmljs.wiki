@@ -4,7 +4,8 @@ The Element class represents an element node in the XML tree.
 
 ### Constructor
 
-#### new libxml.Element(doc, name)
+
+#### new libxmljs.Element(doc, name)
 
 >Creates a new element object called name
 
@@ -15,7 +16,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, content)
+#### new libxmljs.Element(doc, name, content)
 
 >Creates a new element object called name with content as its content
 
@@ -27,7 +28,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, attrs)
+#### new libxmljs.Element(doc, name, attrs)
 
 >Creates a new element object called name with attrs as its attributes
 
@@ -39,7 +40,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, callback)
+#### new libxmljs.Element(doc, name, callback)
 
 >Creates a new element object called name then calls callback passing the
             new object as an argument.
@@ -52,7 +53,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, attrs, content)
+#### new libxmljs.Element(doc, name, attrs, content)
 
 >Creates a new element object called name with attrs as its attributes
 
@@ -65,7 +66,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, attrs, callback)
+#### new libxmljs.Element(doc, name, attrs, callback)
 
 >Creates a new element object called name with attrs as its attributes
 
@@ -78,7 +79,7 @@ The Element class represents an element node in the XML tree.
 
 >**returns**  a new element object
 
-#### new libxml.Element(doc, name, attrs, content, callback)
+#### new libxmljs.Element(doc, name, attrs, content, callback)
 
 >Creates a new element object called name with attrs as its attributes
 
@@ -93,6 +94,7 @@ The Element class represents an element node in the XML tree.
 >**returns**  a new element object
 
 ### Methods
+
 
 #### element.addChild(child)
 
@@ -158,8 +160,8 @@ The Element class represents an element node in the XML tree.
 
 #### element.defineNamespace(href)
 
->Define a new namespace on the node using href for the URI
-            This will only define the namespace but wont add it to the node
+>Define a new namespace on the node using href for the URI.
+This will only define the namespace but wont add it to the node
 
 >**args**  
 *href* - a string representing the URI for the new namespace  
@@ -169,9 +171,8 @@ The Element class represents an element node in the XML tree.
 
 #### element.defineNamespace(prefix, href)
 
->Define a new namespace on the node using href for the URI and prefix as
-            the prefix
-            This will only define the namespace but wont add it to the node
+>Define a new namespace on the node using href for the URI and prefix 
+as the prefix. This will only define the namespace but wont add it to the node
 
 >**args**  
 *prefix* - a string representing the prefix for the new namespace  
@@ -204,10 +205,11 @@ The Element class represents an element node in the XML tree.
 *xpath* - must be a string representing the xpath to search  
 *ns_uri* - must be a string representing the namespace uriExample
 
-                doc.find("xmlns:child-name", "ns:uri")  
-
 
 >**returns**  an array of element objects
+
+>**example**
+    element.find("xmlns:child-name", "http://www.example.com/xmlns")
 
 #### element.get(xpath, ns_uri)
 
@@ -223,10 +225,12 @@ The Element class represents an element node in the XML tree.
 *xpath* - must be a string representing the xpath to search  
 *namespaces* - must be a hash representing the namespacesExample
 
-                doc.find("ns-1:child-name", {"ns-1": "ns:uri"})doc.find("ns-1:child1/ns-2:child2", {"ns-1": "ns:uri1", "ns-2": "ns:uri2"})  
-
-
 >**returns**  an array of element objects
+
+>**example**
+    doc.find("ns-1:child-name", {"ns-1":"http://www.example.com/xmlns"});
+    doc.find("ns-1:child1/ns-2:child2", {"ns-1": "http://www.example.com/xmlns/1"
+                                         ,"ns-2": "http://www.example.com/xmlns/2"});  
 
 #### element.get(xpath, ns_uri)
 
@@ -268,9 +272,10 @@ The Element class represents an element node in the XML tree.
 
 #### element.namespace(href)
 
->Add namespace with href as the URI to the node
-            This will search up the tree to find a namespace with the given href and, if
-            found will use it. Otherwise it will create a new namespace.
+>Add namespace with href as the URI to the node. 
+This will search up the tree to find a namespace 
+with the given href and, if found will use it. 
+Otherwise it will create a new namespace.
 
 >**args**  
 *href* - a string representing the namespace URI  

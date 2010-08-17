@@ -5,14 +5,15 @@ instantiating an object using the "new" keyword or by parsing a document.
 
 ### Constructor
 
-#### new libxml.Document();
+
+#### new libxmljs.Document();
 
 >Instantiate a new document object defaulting the version to 1.0 and the
 encoding to UTF-8.
 
 >**returns**  a new document object
 
-#### new libxml.Document(callback);
+#### new libxmljs.Document(callback);
 
 >Instantiate a new document object defaulting the version to 1.0 and the
 encoding to UTF-8.
@@ -23,7 +24,7 @@ encoding to UTF-8.
 
 >**returns**  a new document object
 
-#### new libxml.Document(version);
+#### new libxmljs.Document(version);
 
 >Instantiate a new document setting the version to version and defaulting
 the encoding to UTF-8.
@@ -34,7 +35,7 @@ the encoding to UTF-8.
 
 >**returns**  a new document object
 
-#### new libxml.Document(version, callback);
+#### new libxmljs.Document(version, callback);
 
 >Instantiate a new document setting the version to version and defaulting
 the encoding to UTF-8.
@@ -46,7 +47,7 @@ the encoding to UTF-8.
 
 >**returns**  a new document object
 
-#### new libxml.Document(version, encoding);
+#### new libxmljs.Document(version, encoding);
 
 >Instantiate a new document setting the version to version and the encoding
 to encoding.
@@ -58,7 +59,7 @@ to encoding.
 
 >**returns**  a new document object
 
-#### new libxml.Document(version, encoding, callback);
+#### new libxmljs.Document(version, encoding, callback);
 
 >Instantiate a new document setting the version to version and the encoding
 to encoding.
@@ -73,7 +74,8 @@ to encoding.
 
 ### Methods
 
-#### xmldocument.child(idx)
+
+#### doc.child(idx)
 
 >A convenience method to get the idxth child of the root element
 See Element#child for more information
@@ -84,31 +86,31 @@ See Element#child for more information
 
 >**returns**  a element object or null
 
-#### xmldocument.childNodes()
+#### doc.childNodes()
 
 >Get all the children of the root node
 
 >**returns**  an array of element objects
 
-#### xmldocument.document()
+#### doc.document()
 
 >A convenience method that 
 
 >**returns**  the document object
 
-#### xmldocument.errors()
+#### doc.errors()
 
 >An array of recoverable errors encountered while parsing the document
 
 >**returns**  an array of SyntaxErrors
 
-#### xmldocument.encoding()
+#### doc.encoding()
 
 >Gets the document's encoding
 
 >**returns**  a string representation of the document encoding
 
-#### xmldocument.encoding(enc)
+#### doc.encoding(enc)
 
 >Sets the document's encoding
 
@@ -118,7 +120,7 @@ See Element#child for more information
 
 >**returns**  the document object
 
-#### xmldocument.find(xpath)
+#### doc.find(xpath)
 
 >A convenience method to search the document starting at the root node
 See Element#find for more information
@@ -129,7 +131,7 @@ See Element#find for more information
 
 >**returns**  an array of element objects
 
-#### xmldocument.get(xpath)
+#### doc.get(xpath)
 
 >A convenience method to search the document and get the first node in the
 results
@@ -137,24 +139,24 @@ See Element#get for more information
 
 >**returns**  a element object or null
 
-#### xmldocument.node([args])
+#### doc.node([args])
 
 >A convenience method for creating and setting the root node
-See new libxml.Element for the full spec
+See new libxmljs.Element for the full spec
 
-#### xmldocument.root()
+#### doc.root()
 
 >The root element of the document
 
 >**returns**  an element object or null
 
-#### xmldocument.toString()
+#### doc.toString()
 
 >Renders the document to a string
 
 >**returns**  a string representation of the document
 
-#### xmldocument.version()
+#### doc.version()
 
 >Gets the document version.
 

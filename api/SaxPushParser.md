@@ -2,13 +2,14 @@
 
 libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 
-#### new libxml.SaxPushParser()
+### Constructor
+
+
+#### new libxmljs.SaxPushParser()
 
 >Instantiate a new SaxParser
 
->**returns**  a SaxParser object
-
-#### new libxml.SaxPushParser(callback)
+#### new libxmljs.SaxPushParser(callback)
 
 >Instantiate a new SaxParser
 
@@ -16,9 +17,10 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *callback* - a function that accepts the new sax parser as an argument  
 
 
->**returns**  a SaxParser object
+### Methods
 
-#### saxpushparser.parser.push(string)
+
+#### parser.push(string)
 
 >Push a chunk of data into the parserreturn: boolean. true if no errors, false otherwise
 
@@ -26,15 +28,15 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *string* - a string representing the document to parse  
 
 
-#### saxpushparser.parser.onStartDocument(function() {})
+#### parser.onStartDocument(function() {})
 
 >Called at the start of a document
 
-#### saxpushparser.parse.onEndDocument(function() {})
+#### parse.onEndDocument(function() {})
 
 >Called at the end of the document parse
 
-#### saxpushparser.parser.onStartElementNS(function(elem, attrs, prefix, uri, namespaces) {})
+#### parser.onStartElementNS(function(elem, attrs, prefix, uri, namespaces) {})
 
 >Called on an open element tag
 
@@ -46,7 +48,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *namespaces* - an array of arrays: [[prefix, uri]]  
 
 
-#### saxpushparser.parser.onEndElementNS(function(elem, prefix, uri) {})
+#### parser.onEndElementNS(function(elem, prefix, uri) {})
 
 >Called at the close of an element
 
@@ -56,7 +58,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *uri* - the namespace URI of the element  
 
 
-#### saxpushparser.parser.onCharacters(function(chars) {})
+#### parser.onCharacters(function(chars) {})
 
 >Called when a set of content characters is encountered
 
@@ -64,7 +66,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *chars* - a string of characters  
 
 
-#### saxpushparser.parser.onCdata(function(cdata) {})
+#### parser.onCdata(function(cdata) {})
 
 >Called when a CDATA is encountered
 
@@ -72,7 +74,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *cdata* - a string representing the CDATA  
 
 
-#### saxpushparser.parser.onComment(function(msg) {})
+#### parser.onComment(function(msg) {})
 
 >Called when a comment is encountered
 
@@ -80,7 +82,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *msg* - a string representing the comment  
 
 
-#### saxpushparser.parser.onWarning(function(msg) {})
+#### parser.onWarning(function(msg) {})
 
 >Called when a warning is encountered
 
@@ -88,7 +90,7 @@ libxmljs provides a SAX2 push parser interface that accepts chunks of data.
 *msg* - a string representing the warning message  
 
 
-#### saxpushparser.parser.onError(function(msg) {})
+#### parser.onError(function(msg) {})
 
 >Called when an error is encountered
 
