@@ -20,9 +20,8 @@ To build the addon, the libxml C library must be installed and the xml2-config h
     npm install libxmljs
 
 **source**
-    > make
 
-This will generate libxmljs.node in the root of the source folder.  You can copy this file to `~/.node_libraries` or any other directory in your require path.
+In the root of the source directory, just run `make`.  This will generate libxmljs.node in the root of the source folder.  You can copy this file to `~/.node_libraries` or any other directory in your require path.
 
 **node**
     var libxml = require('libxmljs');
