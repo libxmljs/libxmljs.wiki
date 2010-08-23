@@ -9,8 +9,6 @@ It also plays nicely with [[node.js|http://nodejs.org/]]
 * GitHub Repo - [[http://github.com/polotek/libxmljs]]
 * Docs - [[http://github.com/polotek/libxmljs/wiki]]
 * Mailing list - [[http://groups.google.com/group/libxmljs]]
-* [[Requirements]]
-* [[Installation/Building|Building]]
 
 ## Installation
 
