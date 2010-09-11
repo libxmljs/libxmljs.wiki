@@ -9,14 +9,19 @@ It also plays nicely with [[node.js|http://nodejs.org/]]
 * GitHub Repo - [[http://github.com/polotek/libxmljs]]
 * Docs - [[http://github.com/polotek/libxmljs/wiki]]
 * Mailing list - [[http://groups.google.com/group/libxmljs]]
-* [[Requirements]]
-* [[Installation/Building|Building]]
 
-## Using
+## Installation
 
-*node.js*
-Move libxmljs.node to your project's directory and throw this into your script:
+To build the addon, the libxml C library must be installed and the xml2-config helper script must be on your path.
 
+**npm**
+    npm install libxmljs
+
+**source**
+
+In the root of the source directory, just run `make`.  This will generate libxmljs.node in the root of the source folder.  You can copy this file to `~/.node_libraries` or any other directory in your require path.
+
+**node**
     var libxml = require('libxmljs');
 
 ## API
