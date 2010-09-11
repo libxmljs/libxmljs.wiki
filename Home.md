@@ -10,6 +10,12 @@ It also plays nicely with [[node.js|http://nodejs.org/]]
 * Docs - [[http://github.com/polotek/libxmljs/wiki]]
 * Mailing list - [[http://groups.google.com/group/libxmljs]]
 
+## Requirements
+
+* libxml
+* node.js
+* v8 (comes bundled with node, no need to install)
+
 ## Installation
 
 To build the addon, the libxml C library must be installed and the xml2-config helper script must be on your path.
@@ -26,7 +32,7 @@ In the root of the source directory, just run `make`.  This will generate libxml
 
 ## API
 
-Some examples below or check out the full [[Documentation]]
+Some examples below or check out the full [[Documentation|#api]]
 
 ### Builder
 
@@ -114,16 +120,4 @@ Push parsers are created the same way DOM parsers are, but take input a chunk at
     while(xmlChunk)
       parser.push(xmlChunk);
 
-## Requirements
-
-* libxml
-* v8 (for the standalone version)
-* node.js (for the node.js version, v8 comes bundled)
-
-## Building
-
-To build the node.js plugin use:
-
-    make libxmljs.node
-
-Standalone version is coming soon
+<a name="api"></a>
