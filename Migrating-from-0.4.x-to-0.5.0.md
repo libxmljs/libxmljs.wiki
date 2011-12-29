@@ -1,4 +1,4 @@
-This page lists the API changes that occurred between the 0.4.x release and the 1.0.0 release. If you find that something was missed, please add it below.
+This page lists the API changes that occurred between the 0.4.x release and the 0.5.0 release. If you find that something was missed, please add it below.
 
 ## Node Creation
 Node creation no longer takes a callback. This was changed to not give the appearance that the function is async. It returns immediately. This also simplifies code as you don't need to keep creating functions to use the new nodes.
