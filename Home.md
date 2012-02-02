@@ -75,12 +75,6 @@ This will yield the same results.
 
 ### Parsing
 
-By file:
-
-    var doc = libxml.parseXmlFile([filename]);
-
-By String:
-
     var doc = libxml.parseXmlString([xmlString]);
 
 #### SAX Parsing
