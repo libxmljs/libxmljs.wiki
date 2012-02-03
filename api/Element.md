@@ -132,7 +132,7 @@ The Element class represents an element node in the XML tree.
 >**returns** - a Node object or null
 
 
-### elements.childNodes()
+### element.childNodes()
 
 >Get a list of all the immediate children of the element
 
@@ -217,9 +217,9 @@ The Element class represents an element node in the XML tree.
 
 >**returns** - an array of Node objects
 
-*example*  
+*examples*  
     doc.find("xmlns:child-name", "ns:uri")
-
+    doc.find('//blahns:child-name', { blahns: 'http://somenamespace.com/for/blah'});
 
 ### element.get(xpath, ns_uri)
 
