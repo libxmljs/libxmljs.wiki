@@ -219,7 +219,7 @@ The Element class represents an element node in the XML tree.
 
 *examples*  
     doc.find("xmlns:child-name", "ns:uri")
-    doc.find('//blahns:child-name', { blahns: 'http://somenamespace.com/for/blah'});
+    doc.find('//y:child-name', { y: 'http://some.com/for/y'});
 
 ### element.get(xpath, ns_uri)
 
