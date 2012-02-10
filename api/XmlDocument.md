@@ -86,6 +86,8 @@ See Element#get for more information
 *name* - the tag name
 *content* - text content of the node (a string)
 
+>**returns** the newly created node
+
 ### doc.root()
 
 >The root element of the document
