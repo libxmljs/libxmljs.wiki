@@ -37,12 +37,6 @@ See Element#child for more information
 
 >**returns**  an array of element objects
 
-### doc.document()
-
->A convenience method that 
-
->**returns**  the document object
-
 ### doc.errors()
 
 >An array of recoverable errors encountered while parsing the document
@@ -84,10 +78,13 @@ See Element#get for more information
 
 >**returns**  a element object or null
 
-### doc.node([args])
+### doc.node(name, content)
 
 >A convenience method for creating and setting the root node
-See new libxmljs.Element for the full spec
+
+>**args**
+*name* - the tag name
+*content* - text content of the node (a string)
 
 ### doc.root()
 
