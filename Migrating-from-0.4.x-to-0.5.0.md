@@ -45,7 +45,7 @@ Before you would do:
         cb.onStartDocument(function() ... );
     });
 
-You should now do:
+You should now do (or better use the event emitter interface, see above):
 
     var parser = new SaxPushParser({
         startDocument: function() ...
