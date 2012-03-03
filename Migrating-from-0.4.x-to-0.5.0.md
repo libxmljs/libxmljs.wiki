@@ -15,6 +15,19 @@ You should now do:
     var root = doc.node('root');
     var child = root.node('child');
 
+## Attributes
+The attribute constructor no longer exists. To create an attribute just call the 'attr' method on a node. The constructor method was more verbose and error prone.
+
+Old way
+
+    var a = new libxmljs.Attribute(node, attr_name, attr_value);
+
+New Way
+
+    node.attr(attr_name, attr_value);
+
+You can also pass an object to attr of key-value pairs to set multiple attributes.
+
 ## Sax Parsers
 
 Sax parser is an event emitter. You can connect to all of the events after creating a sax parser using the typical event emitter api.
