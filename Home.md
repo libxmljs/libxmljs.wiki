@@ -79,43 +79,33 @@ This will yield the same results.
 
 #### SAX Parsing
 
-Callbacks for SAX are created during the instantiation of the parser object. You can omit any callback you're not interested in. Below is just a list of callbacks currently supported with the arguments they'll be sent.
+SAX parsing objects are event emitters and callbacks can be connected in typical node.js fashion.
 
-    var parser = new libxml.SaxParser(function(cb) {
-      cb.onStartDocument(function() {});
-      cb.onEndDocument(function() {});
-      cb.onStartElementNS(function(elem, attrs, prefix, uri, namespaces) {});
-      cb.onEndElementNS(function(elem, prefix, uri) {});
-      cb.onCharacters(function(chars) {});
-      cb.onCdata(function(cdata) {});
-      cb.onComment(function(msg) {});
-      cb.onWarning(function(msg) {});
-      cb.onError(function(msg) {});
+    var parser = new libxml.SaxParser();
+
+    parser.on('startDocument', ...);
+    parser.on('startElement', ...);
+
+There is also a shorthand syntax for adding event callbacks during parser creation.
+
+    var parser = new libxml.SaxParser({
+      startDocument: function() {...},
+      endDocument: function() {...},
+      startElementNS: function(elem, attrs, prefix, uri, namespaces) {...},
     });
 
-    // Parse a string:
+    // parse a string
     parser.parseString([xmlString]);
-
-    // Parse a file:
-    parser.parseFile([filename]);
 
 #### SAX Push Parsing
 
 Push parsers are created the same way DOM parsers are, but take input a chunk at a time:
 
-    var parser = new libxml.SaxPushParser(function(cb) {
-      cb.onStartDocument(function() {});
-      cb.onEndDocument(function() {});
-      cb.onStartElementNS(function(elem, attrs, prefix, uri, namespaces) {});
-      cb.onEndElementNS(function(elem, prefix, uri) {});
-      cb.onCharacters(function(chars) {});
-      cb.onCdata(function(cdata) {});
-      cb.onComment(function(msg) {});
-      cb.onWarning(function(msg) {});
-      cb.onError(function(msg) {});
-    });
+    var parser = new libxml.SaxPushParser();
 
-    while(xmlChunk)
+    // connect any callbacks here
+
+    while(xmlChunk) {
       parser.push(xmlChunk);
+    }
 
-[Here's a more complex example](https://gist.github.com/484083)
