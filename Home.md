@@ -47,8 +47,8 @@ To build an XML document simply create all the required nodes (indentation is me
 ```javascript
 var doc = new libxml.Document();
   doc.node('root')
-    .node('child', {foo: 'bar'})
-      .node('grandchild', {baz: 'fizbuzz'}, 'grandchild content')
+    .node('child').attr({foo: 'bar'})
+      .node('grandchild', 'grandchild content').attr({baz: 'fizbuzz'})
     .parent()
   .parent()
     .node('sibling', 'with content!');
@@ -109,4 +109,3 @@ while(xmlChunk) {
   parser.push(xmlChunk);
 }
 ```
-
