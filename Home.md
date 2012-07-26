@@ -42,17 +42,16 @@ Check out some examples on parsing and building xml documents below.
 
 ### Builder
 
-There are two main ways to use the builder. The first:
+To build an XML document simply create all the required nodes (indentation is meant to represent location in the tree, you can capture any intermediate variable to reuse):
 
 ```javascript
-var doc = new libxml.Document(function(n) {
-  n.node('root', function(n) {
-    n.node('child', {foo: 'bar'}, function(n) {
-      n.node('grandchild', {baz: 'fizbuzz'}, 'grandchild content');
-    });
-    n.node('sibling', 'with content!');
-  });
-});
+var doc = new libxml.Document();
+  doc.node('root')
+    .node('child', {foo: 'bar'})
+      .node('grandchild', {baz: 'fizbuzz'}, 'grandchild content')
+    .parent()
+  .parent()
+    .node('sibling', 'with content!');
 ```
 
 Calling doc.toString() will yield the following XML:
@@ -67,23 +66,11 @@ Calling doc.toString() will yield the following XML:
 </root>
 ```
 
-The other way is through chaining (indentation is meant to represent location in the tree):
-
-```javascript
-var doc = new libxml.Document();
-  doc.node('root')
-    .node('child', {foo: 'bar'})
-      .node('grandchild', {baz: 'fizbuzz'}, 'grandchild content')
-    .parent()
-  .parent()
-    .node('sibling', 'with content!');
-```
-
-This will yield the same results.
-
 ### Parsing
 
-    var doc = libxml.parseXmlString([xmlString]);
+```javascript
+var doc = libxml.parseXmlString([xmlString]);
+```
 
 #### SAX Parsing
 
