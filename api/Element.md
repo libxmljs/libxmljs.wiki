@@ -308,3 +308,4 @@ namespace.
 >Get the xpath of the element
 
 >**returns** - a string representing the xpath of the element
+
