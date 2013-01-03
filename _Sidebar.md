@@ -1,7 +1,6 @@
 * [[Libxmljs]]
-* [[XmlDocument]]
+* [[Document]]
 * [[Element]]
-* [[HtmlDocument]]
 * [[SaxParser]]
 * [[SaxPushParser]]
 * [[SyntaxError]]
