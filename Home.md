@@ -25,20 +25,7 @@ var child = children[0];
 console.log(child.attr('foo').value()); // prints "bar"
 ```
 
-## API
-
-* [[Libxmljs]]
-* [[XmlDocument]]
-* [[Element]]
-* [[Attribute]]
-* [[Namespace]]
-* [[HtmlDocument]]
-* [[Parser]]
-* [[SaxParser]]
-* [[SaxPushParser]]
-* [[SyntaxError]]
-
-Check out some examples on parsing and building xml documents below.
+## Examples
 
 ### Builder
 
