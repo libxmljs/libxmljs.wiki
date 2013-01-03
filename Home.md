@@ -68,7 +68,6 @@ var parser = new libxml.SaxParser();
 
 parser.on('startDocument', ...);
 parser.on('startElement', ...);
-```
 
 // parse a complete document
 parser.parseString([xmlString]);
