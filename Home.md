@@ -27,6 +27,43 @@ console.log(child.attr('foo').value()); // prints "bar"
 
 ## Examples
 
+### Parsing
+
+```javascript
+var doc = libxml.parseXmlString([xmlString]);
+```
+
+### SAX Parsing
+
+SAX parsing objects are event emitters and callbacks can be connected in typical node.js fashion.
+
+```javascript
+var parser = new libxml.SaxParser();
+
+parser.on('startDocument', ...);
+parser.on('startElement', ...);
+
+// parse a complete document
+parser.parseString([xmlString]);
+```
+
+### SAX Push Parsing
+
+Push parsers are created the same way DOM parsers are, but take input a chunk at a time:
+
+```javascript
+var parser = new libxml.SaxPushParser();
+
+// connect any callbacks here
+parser
+  .on('startDocument', ...)
+  .on('startElement', ...)
+
+while(xmlChunk) {
+  parser.push(xmlChunk);
+}
+```
+
 ### Builder
 
 To build an XML document simply create all the required nodes (indentation is meant to represent location in the tree, you can capture any intermediate variable to reuse):
@@ -53,39 +90,3 @@ Calling doc.toString() will yield the following XML:
 </root>
 ```
 
-### Parsing
-
-```javascript
-var doc = libxml.parseXmlString([xmlString]);
-```
-
-#### SAX Parsing
-
-SAX parsing objects are event emitters and callbacks can be connected in typical node.js fashion.
-
-```javascript
-var parser = new libxml.SaxParser();
-
-parser.on('startDocument', ...);
-parser.on('startElement', ...);
-
-// parse a complete document
-parser.parseString([xmlString]);
-```
-
-#### SAX Push Parsing
-
-Push parsers are created the same way DOM parsers are, but take input a chunk at a time:
-
-```javascript
-var parser = new libxml.SaxPushParser();
-
-// connect any callbacks here
-parser
-  .on('startDocument', ...)
-  .on('startElement', ...)
-
-while(xmlChunk) {
-  parser.push(xmlChunk);
-}
-```
