@@ -70,16 +70,7 @@ parser.on('startDocument', ...);
 parser.on('startElement', ...);
 ```
 
-There is also a shorthand syntax for adding event callbacks during parser creation.
-
-```javascript
-var parser = new libxml.SaxParser({
-  startDocument: function() {...},
-  endDocument: function() {...},
-  startElementNS: function(elem, attrs, prefix, uri, namespaces) {...},
-});
-
-// parse a string
+// parse a complete document
 parser.parseString([xmlString]);
 ```
 
@@ -91,6 +82,9 @@ Push parsers are created the same way DOM parsers are, but take input a chunk at
 var parser = new libxml.SaxPushParser();
 
 // connect any callbacks here
+parser
+  .on('startDocument', ...)
+  .on('startElement', ...)
 
 while(xmlChunk) {
   parser.push(xmlChunk);
