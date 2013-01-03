@@ -1,6 +1,6 @@
 # Libxmljs
 
-LibXML bindings for  [node.js](http://nodejs.org/)
+[LibXML](http://www.xmlsoft.org/) bindings for [node.js](http://nodejs.org/)
 
 ```javascript
 var libxmljs = require("libxmljs");
