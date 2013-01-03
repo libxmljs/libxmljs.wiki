@@ -1,7 +1,6 @@
 * [[Libxmljs]]
 * [[XmlDocument]]
 * [[Element]]
-* [[Attribute]]
 * [[Namespace]]
 * [[HtmlDocument]]
 * [[SaxParser]]
