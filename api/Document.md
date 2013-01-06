@@ -106,3 +106,12 @@ See Element#get for more information
 
 >**returns**  a string representation of the document version
 
+### doc.setDtd(name, ext, sys)
+
+>Sets the Dtd on the document.
+
+>**args**  
+*name* - Name of the DTD  
+*ext* - The external id for the DTD  
+*sys* - The system id for the DTD  
+
