@@ -94,9 +94,12 @@ See Element#get for more information
 
 >**returns**  an element object or null
 
-### doc.toString()
+### doc.toString([formatting])
 
 >Renders the document to a string
+
+>**args**
+*formatting* - an optional boolean to indicate whether the output is formatted (newlines, indentation, etc) or not. Default is `true`. Specify `false` if you wish to have unformatted output.
 
 >**returns**  a string representation of the document
 
