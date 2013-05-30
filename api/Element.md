@@ -41,6 +41,15 @@ The Element class represents an element node in the XML tree.
 >**returns** - a string representing the content of the Element
   including the text() of all child Nodes
 
+### element.text(new_text)
+
+>Set the text for the element
+
+>**args**
+*new_text* - the new contents for the element's text node
+
+>**returns** - the Element object
+
 
 ### element.attr(name)
 
