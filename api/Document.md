@@ -90,9 +90,15 @@ See Element#get for more information
 
 ### doc.root()
 
->The root element of the document
+>Get the root element of the document
 
->**returns**  an element object or null
+>**returns**  an element object or null. If the only element contained in the document is a comment node null will be returned.
+
+### doc.root(node)
+
+>Set the root element of the document.
+
+>**returns**  the node object.
 
 ### doc.toString([formatting])
 
