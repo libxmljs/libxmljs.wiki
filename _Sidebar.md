@@ -2,6 +2,7 @@
 * [[Document]]
 * [[Node]]
 * [[Element]]
+* [[Comment]]
 * [[SaxParser]]
 * [[SaxPushParser]]
 * [[SyntaxError]]
