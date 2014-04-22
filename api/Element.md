@@ -235,8 +235,9 @@ This is syntactic sugar for `find(xpath, namespaces)[0]`
 
 ### element.defineNamespace(href)
 
->Define a new namespace on the element using href for the URI.  This
-will only define the namespace but wont add it to the node
+>Define a new namespace attribute on the element using href for the URI. For example:  
+> `element.defineNamespace("http://www.example.org/books")` will result in  
+> `<someElement xmlns="http://www.example.org/books">...</someElement>`
 
 >**args**
 *href* - a string representing the URI of the new namespace
@@ -246,9 +247,12 @@ will only define the namespace but wont add it to the node
 
 ### element.defineNamespace(prefix, href)
 
->Define a new namespace on the element using href for the URI and
-prefix as the prefix. This will only define the namespace but wont add
-it to the node
+>Define a new namespace attribute on the element using href for the URI and
+prefix as the prefix. The prefix will only appear in the attribute, but will not be added to the element name. Use `namespace(prefix, href)` to do this.
+
+> Example:  
+> `element.defineNamespace("book", "http://www.example.org/books")` will result in  
+> `<someElement xmlns:book="http://www.example.org/books">...</someElement>`
 
 >**args**
 *prefix* - a string representing the prefix for the new namespace
