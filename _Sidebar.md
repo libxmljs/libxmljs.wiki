@@ -3,6 +3,7 @@
 * [[Node]]
 * [[Element]]
 * [[Comment]]
+* [[Namespace]]
 * [[SaxParser]]
 * [[SaxPushParser]]
 * [[SyntaxError]]
