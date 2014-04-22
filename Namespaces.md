@@ -17,3 +17,7 @@ A namespace object cannot be directly created trough a constructor, but instead 
 > **returns** The URI of the namespace.  
 > Example: For the following node: `<nodel xmlns:book="http://www.example.org/books></novel>`  
 > `element.namespace().href()` would return `'http://www.example.org/books'`
+
+## XPath with Namespaces
+To retrieve elements which have namespaces attached with an xpath query an object defining the namespace must be passed to the `document.get()` function:  
+> `document.get('book:novel', { book: 'http://www.example.org/books'})`
