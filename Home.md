@@ -95,7 +95,7 @@ Calling doc.toString() will yield the following XML:
 
 ### Validating against XSD schema
 
-```
+```javascript
 var xsd = '<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"><xs:element name="comment"><xs:complexType><xs:all><xs:element name="author" type="xs:string"/><xs:element name="content" type="xs:string"/></xs:all></xs:complexType></xs:element></xs:schema>';
 var xml_valid = '<?xml version="1.0"?><comment><author>author</author><content>nothing</content></comment>';
 var xml_invalid = '<?xml version="1.0"?><comment>A comment</comment>';
