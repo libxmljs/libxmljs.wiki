@@ -105,5 +105,18 @@ var xmlDocValid = libxml.parseXml(xml_valid);
 var xmlDocInvalid = libxml.parseXml(xml_invalid);
 
 assert.equal(xmlDocValid.validate(xsdDoc), true);
+assert.equal(xmlDocValid.validationErrors.length, 0);
 assert.equal(xmlDocInvalid.validate(xsdDoc), false);
+
+// if pull/227 is applied
+assert.equal(xmlDocInvalid.validationErrors.length, 2);
+console.log(xmlDocInvalid.validationErrors);
+```
+
+it prints something like this:
+```javascript
+[ { [Error: Element 'comment': Character content other than whitespace is not allowed because the content type is 'element-only'.
+  ] domain: 17, code: 1843, level: 2, column: 0, line: 2 },
+  { [Error: Element 'comment': Missing child element(s). Expected is one of ( author, content ).
+  ] domain: 17, code: 1871, level: 2, column: 0, line: 2 } ]
 ```
