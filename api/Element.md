@@ -21,7 +21,7 @@ The Element class represents an element node in the XML tree.
 
 > Creates a new element and adds it as a child node to this element
 
->**returns** The original element
+>**returns** The new element
 
 ### element.name()
 
