@@ -2,6 +2,7 @@
 * [[Document]]
 * [[Node]]
 * [[Element]]
+* [[Attribute]]
 * [[Comment]]
 * [[Namespaces]]
 * [[SaxParser]]
