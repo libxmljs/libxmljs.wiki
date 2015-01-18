@@ -5,7 +5,7 @@ Namespaces support is provided through the use of
 * `element.defineNamespace()`
 
 ## Constructor
-A namespace object cannot be directly created trough a constructor, but instead it is created through the element object, with `element.defineNamespace(href, prefix)` or through `element.namespace(href)` or `element.namespace(href, prefix)`. See [[Element]] for details.
+A namespace object cannot be directly created through a constructor, but instead it is created through the element object, with `element.defineNamespace(href, prefix)` or through `element.namespace(href)` or `element.namespace(href, prefix)`. See [[Element]] for details.
 
 ## Methods
 ### namespace.prefix()
