@@ -3,7 +3,7 @@
 [LibXML](http://www.xmlsoft.org/) bindings for [node.js](http://nodejs.org/)
 
 ```javascript
-var libxmljs = require("libxmljs");
+var libxml = require("libxmljs");
 var xml =  '<?xml version="1.0" encoding="UTF-8"?>' +
            '<root>' +
                '<child foo="bar">' +
@@ -12,7 +12,7 @@ var xml =  '<?xml version="1.0" encoding="UTF-8"?>' +
                '<sibling>with content!</sibling>' +
            '</root>';
 
-var xmlDoc = libxmljs.parseXmlString(xml);
+var xmlDoc = libxml.parseXmlString(xml);
 
 // xpath queries
 var gchild = xmlDoc.get('//grandchild');
