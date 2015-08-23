@@ -81,7 +81,7 @@ var doc = new libxml.Document();
     .node('sibling', 'with content!');
 ```
 
-Calling doc.toString() will yield the following XML:
+Calling `doc.toString()` will yield the following XML:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -92,6 +92,8 @@ Calling doc.toString() will yield the following XML:
     <sibling>with content!</sibling>
 </root>
 ```
+
+Note that you ***must*** use `toString()` in order to create XML output. If you inspect the `doc` variable above without calling `toString()` on it, you will only receive an empty object.
 
 ### Validating against XSD schema
 
