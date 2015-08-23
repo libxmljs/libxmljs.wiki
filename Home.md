@@ -110,7 +110,6 @@ assert.equal(xmlDocValid.validate(xsdDoc), true);
 assert.equal(xmlDocValid.validationErrors.length, 0);
 assert.equal(xmlDocInvalid.validate(xsdDoc), false);
 
-// if pull/227 is applied
 assert.equal(xmlDocInvalid.validationErrors.length, 2);
 console.log(xmlDocInvalid.validationErrors);
 ```
