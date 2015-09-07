@@ -1,5 +1,5 @@
 # Node
-The node class is the parent class of **Element**, **Comment**, and **Attribute** objects. Its not possible to instantiate objects of type node directly. Instead the respective subclasses have to be used. Never the less the Node class provides a set of functions that every subclass of Node has these are:
+The node class is the parent class of **Element**, **Comment**, and **Attribute** objects. It is not possible to instantiate objects of type node directly. Instead the respective subclasses have to be used. Never the less the Node class provides a set of functions that every subclass of Node has these are:
 
 ### node.doc()
 
