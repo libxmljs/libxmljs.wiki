@@ -31,7 +31,7 @@ The node class is the parent class of **Element**, **Comment**, and **Attribute*
 
 ### node.type()
 
-> **returns** The type of the node, current returns one of ('comment', 'element' or 'attribute')
+> **returns** The type of the node, current returns one of ('comment', 'element', 'text' or 'attribute')
 
 ### node.remove()
 
