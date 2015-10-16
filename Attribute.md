@@ -22,7 +22,7 @@ The constructor for attributes is not exposed. Attributes should be created dire
 
 >**returns** - the Attribute object
 
-### attribute.namespace(content)
+### attribute.namespace()
 >Get the attribute's namespace
 
 >**returns** - a Namespace object or null
