@@ -21,3 +21,8 @@ The constructor for attributes is not exposed. Attributes should be created dire
 *content* - a string representing the new text content for the attribute node
 
 >**returns** - the Attribute object
+
+### attribute.namespace(content)
+>Get the attribute's namespace
+
+>**returns** - a Namespace object or null
