@@ -311,6 +311,14 @@ namespace.
 
 >**returns** - the Element
 
+### element.replace()
+
+>Replace the element with another element or with text.
+
+>**args**
+*replacement* - a string or element
+
+>**returns** - the replacement string or element
 
 ### element.path()
 
