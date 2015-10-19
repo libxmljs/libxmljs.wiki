@@ -41,6 +41,9 @@ The node class is the parent class of **Element**, **Comment**, and **Attribute*
 
 > **returns** Creates a copy of the node.
 
-### node.toString()
+### node.toString([options])
 
 > **returns** Serializes the node to a string. The string will contain all contents of the node formatted as XML and can be used to print the node.
+
+> **args**
+*options* - an optional argument. If boolean, equivalent to named "format" option, indicating whether the output is formatted (newlines, indentation, etc). Default is false. If an object, supports "declaration" (XML_SAVE_NO_DECL), "format" (XML_SAVE_FORMAT), "selfCloseEmpty" (XML_SAVE_NO_EMPTY), and "whitespace" (XML_SAVE_WSNONSIG) boolean options. Also supports "type" option with value "xml" (XML_SAVE_AS_XML), "html" (XML_SAVE_AS_HTML) or "xhtml" (XML_SAVE_XHTML).
