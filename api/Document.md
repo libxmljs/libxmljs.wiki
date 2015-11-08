@@ -109,6 +109,12 @@ See Element#get for more information
 
 >**returns**  a string representation of the document
 
+### doc.type()
+
+> Returns the type when considered as a node.
+
+>**returns**  "document" (a string)
+
 ### doc.version()
 
 >Gets the document version.
