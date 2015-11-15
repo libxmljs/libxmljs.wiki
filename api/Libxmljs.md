@@ -41,4 +41,4 @@ The module export object that comes from `require('libxmljs')`
 
 >Get the amount of memory allocated by libxml
 
->**returns** memory usage in bytes
+>**returns** number of bytes
