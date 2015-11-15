@@ -36,3 +36,9 @@ The module export object that comes from `require('libxmljs')`
 >Parse the string as html and return a Document object. Throws if there was an error parsing
 
 >**returns** a Document
+
+**memoryUsage()**
+
+>Get the amount of memory allocated by libxml
+
+>**returns** memory usage in bytes
