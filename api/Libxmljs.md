@@ -48,3 +48,9 @@ The module export object that comes from `require('libxmljs')`
 >Get the amount of memory allocated by libxml
 
 >**returns** number of bytes
+
+**nodeCount()**
+
+>Get the number of nodes that haven't been freed
+
+>**returns** number of nodes
