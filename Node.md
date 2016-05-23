@@ -13,9 +13,12 @@ The node class is the parent class of **Element**, **Comment**, and **Attribute*
 
 > **returns** The namespace this node belongs to or null. For comment nodes always null.
 
-### node.namespaces()
+### node.namespaces([local])
 
 > **returns** An array of namespaces that the object belongs to.
+
+> **args**
+*local* - an optional argument. If it is `true`, only the namespace declarations local to this node are returned, rather than all of the namespaces in scope at this node (including the ones from the parent elements).
 
 ### node.prevSibling()
 
