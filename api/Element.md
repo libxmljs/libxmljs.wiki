@@ -200,8 +200,8 @@ The Element class represents an element node in the XML tree.
 
 ### element.get(xpath, ns_uri)
 
->Return the first node node that matches the xpath expression
-This this is syntactic sugar for `find(xpath, ns_uri)[0]`
+>Return the first node node that matches the xpath expression.
+This is syntactic sugar for `find(xpath, ns_uri)[0]`
 
 >**args**
 *xpath* - a string representing the xpath to search
