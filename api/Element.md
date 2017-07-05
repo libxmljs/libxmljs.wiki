@@ -193,10 +193,9 @@ The Element class represents an element node in the XML tree.
 
 >**returns** - an array of Node objects
 
-> Examples
+> Examples:
 ```javascript
 doc.find("xmlns:child-name", "ns:uri")
-doc.find('//y:child-name', { y: 'http://some.com/for/y'})
 ```
 
 ### element.get(xpath, ns_uri)
