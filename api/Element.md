@@ -193,10 +193,35 @@ The Element class represents an element node in the XML tree.
 
 >**returns** - an array of Node objects
 
-> Examples:
+> Syntax to use:
 ```javascript
 doc.find("xmlns:child-name", "ns:uri")
 ```
+
+> Examples featuring actual real life namespaces:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document-content xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0">
+  <text:p text:style-name="Heading">Some title</text:p>
+</office:document-content>
+```
+```javascript
+doc.find("xmlns:p", "urn:oasis:names:tc:opendocument:xmlns:text:1.0")
+```
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <content:encoded><![CDATA[Some content]]></content:encoded>
+</rss>
+```
+```javascript
+doc.find("xmlns:encoded", "http://purl.org/rss/1.0/modules/content/")
+```
+
+
+
+
+
 
 ### element.get(xpath, ns_uri)
 
@@ -221,7 +246,7 @@ namespaces
 
 >**returns** - an array of Node objects
 
-> Examples of the syntax to use:
+> Syntax to use:
 ```javascript
 doc.find("ns-1:child-name", {"ns-1": "ns:uri"})
 doc.find("ns-1:child1/ns-2:child2", {"ns-1": "ns:uri1", "ns-2": "ns:uri2"})
