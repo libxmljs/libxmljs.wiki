@@ -55,7 +55,7 @@ The module export object that comes from `require('libxmljs')`
 
 >**returns** number of nodes
 
-###Parser options
+### Parser options
 
  - **recover** - recover on errors Relaxed parsing (XML_PARSE_RECOVER: 1)
  - **noent** - substitute entities (XML_PARSE_NOENT: 2)
