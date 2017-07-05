@@ -218,11 +218,6 @@ doc.find("xmlns:p", "urn:oasis:names:tc:opendocument:xmlns:text:1.0")
 doc.find("xmlns:encoded", "http://purl.org/rss/1.0/modules/content/")
 ```
 
-
-
-
-
-
 ### element.get(xpath, ns_uri)
 
 >Return the first node node that matches the xpath expression.
