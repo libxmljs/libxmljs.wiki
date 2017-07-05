@@ -221,10 +221,31 @@ namespaces
 
 >**returns** - an array of Node objects
 
-*example*
-    doc.find("ns-1:child-name", {"ns-1": "ns:uri"})
-    doc.find("ns-1:child1/ns-2:child2", {"ns-1": "ns:uri1", "ns-2": "ns:uri2"})
+> Examples of the syntax to use:
+```javascript
+doc.find("ns-1:child-name", {"ns-1": "ns:uri"})
+doc.find("ns-1:child1/ns-2:child2", {"ns-1": "ns:uri1", "ns-2": "ns:uri2"})
+```
 
+> Examples featuring actual real life namespaces:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document-content xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0">
+  <text:p text:style-name="Heading">Some title</text:p>
+</office:document-content>
+```
+```javascript
+doc.find("//text:p", {"text": "urn:oasis:names:tc:opendocument:xmlns:text:1.0"})
+```
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <content:encoded><![CDATA[Some content]]></content:encoded>
+</rss>
+```
+```javascript
+doc.find("//content:encoded", {"content": "http://purl.org/rss/1.0/modules/content/"})
+```
 
 ### element.get(xpath, ns_uri)
 
