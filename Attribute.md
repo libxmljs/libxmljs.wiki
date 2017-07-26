@@ -26,3 +26,6 @@ The constructor for attributes is not exposed. Attributes should be created dire
 >Get the attribute's namespace
 
 >**returns** - a Namespace object or null
+
+### attribute.remove()
+>Removes the attribute
