@@ -17,6 +17,14 @@ to encoding.
 
 >**returns**  a new document object
 
+## Properties
+
+### doc.errors
+
+>An array of recoverable errors encountered while parsing the document
+
+>**returns**  an array of SyntaxErrors
+
 ## Methods
 
 
@@ -36,12 +44,6 @@ See Element#child for more information
 >Get all the children of the root node
 
 >**returns**  an array of element objects
-
-### doc.errors()
-
->An array of recoverable errors encountered while parsing the document
-
->**returns**  an array of SyntaxErrors
 
 ### doc.encoding()
 
