@@ -132,3 +132,8 @@ See Element#get for more information
 *ext* - The external id for the DTD  
 *sys* - The system id for the DTD  
 
+### doc.getDtd()
+
+>Get the Dtd of the document.
+
+>**returns**  the dtd object.
