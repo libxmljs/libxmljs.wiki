@@ -220,7 +220,7 @@ doc.find("xmlns:encoded", "http://purl.org/rss/1.0/modules/content/")
 
 ### element.get(xpath, ns_uri)
 
->Return the first node node that matches the xpath expression.
+>Return the first node that matches the xpath expression.
 This is syntactic sugar for `find(xpath, ns_uri)[0]`
 
 >**args**
