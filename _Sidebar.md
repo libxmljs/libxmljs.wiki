@@ -4,6 +4,7 @@
 * [[Element]]
 * [[Attribute]]
 * [[Comment]]
+* [[Processing Instruction]]
 * [[Namespaces]]
 * [[SaxParser]]
 * [[SaxPushParser]]
