@@ -1,4 +1,4 @@
-# Comment
+# Processing Instruction
 The processing instruction class represents an XML processing instruction, e.g. `<?xml-stylesheet type="text/xsl" href="style.xsl"?>`
 
 ## Constructor
