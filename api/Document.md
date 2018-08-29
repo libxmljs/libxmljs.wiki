@@ -80,6 +80,15 @@ See Element#get for more information
 
 >**returns**  a element object or null
 
+### doc.get(xpath, ns_uri)
+
+>A convenience method to search the document and get the first node in the
+results. This overload takes a namespace URI.
+See Element#get for more information
+
+>**returns**  a element object or null
+
+
 ### doc.node(name, content)
 
 >A convenience method for creating and setting the root node
