@@ -25,6 +25,12 @@ to encoding.
 
 >**returns**  an array of SyntaxErrors
 
+### doc.validationErrors
+
+>An array of validation errors occurred during the last call to `doc.validate`
+
+>**returns**  an array of **TODO** Errors, see the bottom of https://github.com/libxmljs/libxmljs/wiki.
+
 ## Methods
 
 
@@ -60,6 +66,16 @@ See Element#child for more information
 
 
 >**returns**  the document object
+
+### doc.validate(xsdDoc)
+
+>Validates a document against an XSD document.
+
+>**args**
+*xsdDoc* - an XMLDocument to validate against
+
+
+>**returns**  True on validation success, false otherwise. In any case, `doc.validationErrors` is filled with the errors, if any.
 
 ### doc.find(xpath)
 
