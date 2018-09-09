@@ -23,7 +23,17 @@ to encoding.
 
 >An array of recoverable errors encountered while parsing the document
 
->**returns**  an array of SyntaxErrors
+>**returns**  an array of [`Error` objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error
+) with the following additional properties: `domain, code, level, column, line`. See [SyntaxError](https://github.com/libxmljs/libxmljs/wiki/SyntaxError) for more information on them.
+>
+> As the objects are instances of `Error`, you can access standard properties such as `name` and `message` on them as well, e.g.:
+>
+> ```
+> doc.validationErrors[0].message // Element 'comment': Character content other than whitespace is not allowed because the content type is 'element-only'.
+> doc.validationErrors[0].domain // 17
+> doc.validationErrors[0].code // 1843
+> // ...
+> ```
 
 ### doc.validationErrors
 
