@@ -72,7 +72,7 @@ See Element#child for more information
 >Validates a document against an XSD document.
 
 >**args**
-*xsdDoc* - an XMLDocument to validate against
+*xsdDoc* - a Document instance (of an XSD document in most cases) to validate against
 
 
 >**returns**  True on validation success, false otherwise. In any case, `doc.validationErrors` is filled with the errors, if any.
