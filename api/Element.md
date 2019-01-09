@@ -67,12 +67,13 @@ The Element class represents an element node in the XML tree.
 >**returns** - an Attribute node or null
 
 
-### element.attr(attrObject)
+### element.attr(name, value)
 
->Create a set of attributes from a hash and add them to the element
+>Set the given attribute with the passed value
 
 >**args**
-*attr* - an object of {name: value} pairs
+*name* - a string representing the name of the attribute
+*value* - a string representing the value of the attribute
 
 >**returns** - the element object
 
