@@ -1,1 +1,0 @@
-![](https://dominiclucero940.wordpress.com/2018/10/14/17/)
