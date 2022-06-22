@@ -34,7 +34,7 @@ var doc = libxml.parseXmlString(xmlString);
 var doc = libxml.parseXmlString(xmlString, { noblanks: true });
 ```
 
-The optional second argument is an object in which you can set `recover`, `noent`, `noblanks`, and `nocdata` properties to `true` to set the corresponding libxml parsing flag. `noblanks` removes non-significant whitespace and is particularly useful when round-tripping XML content with indentation, since the presence of non-significant whitespace in a document turns off automatic formatting in `toString`. (For other options [see the source](https://github.com/polotek/libxmljs/blob/master/src/xml_document.cc#L241).)
+The optional second argument is an object in which you can set `recover`, `noent`, `noblanks`, and `nocdata` properties to `true` to set the corresponding libxml parsing flag. `noblanks` removes non-significant whitespace and is particularly useful when round-tripping XML content with indentation, since the presence of non-significant whitespace in a document turns off automatic formatting in `toString`. (For other options [see the source](https://github.com/libxmljs/libxmljs/blob/23da4cf9eca569a37cc36a26977fa7ab0b53d875/src/xml_document.cc#L286).)
 
 ### SAX Parsing
 
